@@ -36,7 +36,7 @@ Pada final submission, repository harus menghasilkan analisis yang dapat dijalan
 
 ## Ringkasan Penilaian
 
-Nilai Tugas 1 berbobot 25% dari nilai akhir. Penilaian lengkap ada di dokumen spesifikasi tugas; ringkasannya sebagai berikut.
+Nilai Tugas 1 berbobot 30% dari nilai akhir dan menghasilkan dua nilai: Sub-CPMK 1 dan Sub-CPMK 2. Penilaian lengkap ada di dokumen spesifikasi tugas; ringkasannya sebagai berikut.
 
 | Aspek | Bobot | Indikator utama |
 |---|:---:|---|
