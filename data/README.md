@@ -7,7 +7,7 @@
 | Nama dataset | `[ What Indonesia Reads: Wikipedia Top 1000 Daily ]` |
 | Sumber | `[https://www.kaggle.com/datasets/danielaijdkx/indonesian-wikipedia-daily-top-articles]` |
 | Lisensi/ketentuan pakai | `[CC0 1.0 Universal (Public Domain Dedication), https://creativecommons.org/publicdomain/zero/1.0/]` |
-| Ukuran | `[4.154.200 baris (top_articles.parquet, 20,8 MB); 509.234 baris (spike_series.parquet)]` |
+| Ukuran | `[4.154.200 baris (top_articles.parquet, 21,8 MB); 509.234 baris (spike_series.parquet)]` |
 | Periode data | `[Sejak 2015 sampai 2026]` |
 | Unit analisis | `[Satu baris = satu artikel pada satu hari]` |
 
